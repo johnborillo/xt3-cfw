@@ -43,7 +43,7 @@ LOOKS = [
  ("VISION3 500T","vision3-500t-supra-v1",      "T5", ["Kodak Vision3 500T","Tungsten cinema","Third-party look"]),
  ("KODACHROME", "kodachrome-64-v1",            "KC", ["Kodachrome 64","Classic slide look","Third-party look"]),
  ("GOLD 200",   "gold-200-premier-v1",         "G2", ["Kodak Gold 200","Warm consumer look","Third-party look"]),
- ("XTRA 400",   "xtra-400-crystal-v1",         "X4", ["Kodak UltraMax 400","Everyday colour","Third-party look"]),
+ ("SUPERIA 400",   "xtra-400-crystal-v1",         "X4", ["Kodak UltraMax 400","Everyday colour","Third-party look"]),
  ("AEROCOLOR",  "aerocolor-iv-v1",             "A4", ["Aerocolor IV","Aviation film look","Third-party look"]),
  ("ETERNA 500T","eterna-500t-3523xd-v1",       "E5", ["Fujifilm Eterna 500T","Cinema tungsten","Third-party look"]),
  ("AMBER",      "Amber",                       "AM", ["Amber creative look","Warm grade","Third-party look"]),

@@ -1,9 +1,9 @@
-﻿# 自开发 产物/素材 SHA-256（2026-11-29 16-look 版）
+﻿# 自开发 产物/素材 SHA-256（2026-11-29 16-look v2：命名修正+中文描述实验）
 
-ee24b8583c8f73208c4bbb947544d9bd6680167e7b706c477100c9bb1578711c  build_16looks\fast\ffinit.bin
-d06350d6e6a68c04c1a28fabe4edac3c832be24d64875eae70e0924b559e0605  build_16looks\fast\ffboot.bin
-5ab84c897532700c84d69e8a0483eca031afb5bd6ae02fb03b5349a76433b7b0  build_16looks\standard\ffinit.bin
-4fed9f50f0d14bf8ffb1ec3a1b0d4536085d9f45dcec65669470d9e3e453c659  build_16looks\standard\ffboot.bin
+94905169812845338ededb9fcaedaea7f22809f745de35427e82e595e0320763  build_16looks_v2\fast\ffinit.bin
+1c8abc4e675d9ec0e314f030fe51225175fc9a520008396814f694ee1964346c  build_16looks_v2\fast\ffboot.bin
+85de7f16556795d62fad5cd51d2becae27b480b56154a0ee3472b74f9b5fcd7a  build_16looks_cn\fast\ffinit.bin
+8ea451711c3f1379c94ace390ed6c6a04b1f6d45417e2abfb11833929678fafb  build_16looks_cn\fast\ffboot.bin
 7bcda98ed7bdc7b7f3db18731504854c9bb78ba906d010635ad14f3625736d81  assets/tables/aerocolor-iv-v1.bin
 452383a5dc69a837149d7485ff077a5993170f99f75a24fc50df8d21431dd4ef  assets/tables/Amber.bin
 972b3c15f38560a72aa2e7d89b67a2282572b0eda52f92092600790e46948ac7  assets/tables/ektachrome-e100-v1.bin

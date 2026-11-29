@@ -1,4 +1,4 @@
-# 自开发（Self-developed）
+﻿# 自开发（Self-developed）
 
 本目录是本仓库的**自开发内容**：在 `xt3-cfw` 框架之上加入的第三方胶片模拟（custom film rows）与相关工具/文档。原仓库其余部分是上游代码，未改动。
 
@@ -8,7 +8,7 @@
 
 | 项 | 说明 |
 | --- | --- |
-| **16 行自定义胶片** | 第 1 行 `KODAK 5207`（Vision3 250D + 2383 打印模拟）；其余 15 行为真实胶片/风格 look：PORTRA 400/800、PRO 400H、EKTAR 100、VELVIA 100、EKTACHROME、VISION3 500T、KODACHROME、GOLD 200、XTRA 400、AEROCOLOR、ETERNA 500T、AMBER、FADE、NEUTRAL（中性对照） |
+| **16 行自定义胶片** | 第 1 行 `KODAK 5207`（Vision3 250D + 2383 打印模拟）；其余 15 行为真实胶片/风格 look：PORTRA 400/800、PRO 400H、EKTAR 100、VELVIA 100、EKTACHROME、VISION3 500T、KODACHROME、GOLD 200、SUPERIA 400、AEROCOLOR、ETERNA 500T、AMBER、FADE、NEUTRAL（中性对照） |
 | **全链路接入** | 每行有名称、3 行描述、胶片罐图标（GVFF）；接入胶片菜单、Q 菜单、I.Q. 菜单、RAW CONVERSION、回放/拍摄信息图标 |
 | **色彩表** | 每个 look 从 65³（Amber/Fade 为 33³）LUT 三线性降采样到相机 16³/12,288 B 表；共 16 张表（`assets/tables/`） |
 | **构建脚本** | `scripts/build_16looks.py`（最终 16 行版）、`scripts/build_5207_16row.py`（单 look 版）、`scripts/build_5207.py`（第一版） |
@@ -19,8 +19,8 @@
 
 | 文件 | 大小 | SHA-256 |
 | --- | ---: | --- |
-| `fast/ffinit.bin` | 40,808 | `ee24b8583c8f73208c4bbb947544d9bd6680167e7b706c477100c9bb1578711c` |
-| `fast/ffboot.bin` | 31,301,632 | `d06350d6e6a68c04c1a28fabe4edac3c832be24d64875eae70e0924b559e0605` |
+| `fast/ffinit.bin` | 40,808 | `94905169812845338ededb9fcaedaea7f22809f745de35427e82e595e0320763` |
+| `fast/ffboot.bin` | 31,305,728 | `1c8abc4e675d9ec0e314f030fe51225175fc9a520008396814f694ee1964346c` |
 | `standard/ffinit.bin` | 40,808 | `5ab84c897532700c84d69e8a0483eca031afb5bd6ae02fb03b5349a76433b7b0` |
 | `standard/ffboot.bin` | 64,684,032 | `4fed9f50f0d14bf8ffb1ec3a1b0d4536085d9f45dcec65669470d9e3e453c659` |
 
